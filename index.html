@@ -5,4 +5,10 @@
 
 
 
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1449100090668675');fbq('track','PageView');</script>
+<script>(function(){var CAL='https://calendly.com/rafa_estrategista/call-de-escala-para-opcoes-binarias',sent=false;
+document.querySelectorAll('.js-cta').forEach(function(a){a.addEventListener('click',function(e){if(window.Calendly){e.preventDefault();Calendly.initPopupWidget({url:CAL+location.search});}});});
+window.addEventListener('message',function(e){if(e.origin.indexOf('calendly.com')<0||!e.data||e.data.event!=='calendly.event_scheduled'||sent)return;sent=true;fbq('trackCustom','invitee_meeting_scheduled');});})();</script>
 </body></html>
